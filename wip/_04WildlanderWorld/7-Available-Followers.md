@@ -23,7 +23,13 @@ Available Followers
  <summary> Q: My Follower is missing and I can't find them! What do I do? </summary>
 <br>
 A: It happens, sometimes they go off and do their own thing, chase after a churlish deer that called them a milk drinker, or perhaps you left them somewhere and forgot where they call home. 
-Using the RefID of the follower in question, type the following into your console.
+Wildlander includes **Skyrim Search SE**, which looks up the RefID for you. Open the console (the ` key) and type
+
+ ss npc name
+
+replacing `name` with the follower's name, for example `ss npc lydia`. Each match is listed with its form ID, editor ID and **ref ID**, so a name such as `housecarl` lists every housecarl. It also finds followers added by mods. A form ID or a ref ID works as the search too, and the results are saved to `My Games\Skyrim Special Edition\SKSE\skyrim-search-se.log`.
+
+Then, using the RefID of the follower in question, type the following into your console.
 
  prid RefID
 
@@ -32,6 +38,8 @@ followed by
  moveto player
 
 and that should put them in front of you.
+
+The [Console Commands](https://wiki.wildlandermod.com/01Support/Console-Commands/) page lists other useful commands.
 
 </details>
 

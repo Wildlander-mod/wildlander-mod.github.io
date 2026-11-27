@@ -8,10 +8,8 @@ description: Wildlander change log
 
 ## R4 - release [DATE TBD]
 
-Stable 
-{: .label .label-green } 
-Save Safe 
-{: .label .label-blue}
+Not Save Safe. New Game Needed 
+{: .label .label-red }
 
 ### Highlights
 
@@ -21,7 +19,10 @@ Save Safe
 * **Improved Facegen** — Regenerated NPC facegen to fix appearance glitches and character spawning issues
 * **Animation Framework Upgrade** — Migrated from DAR to Open Animation Replacer (OAR) for better performance and flexibility
 * **Quality of Life Improvements** — Added multiple convenience features and bug fixes across core gameplay systems
+* **Crafting Overhaul** — Breaking things down, cooking and brewing have all been reworked from the ground up. What you make, what you break down and what you serve now follow the same rules, and a few things you used to get for free now need a little more thought. Pack accordingly
+* **Fairer Fights** — Disarms have been rethought. Your build and your block now decide whether you keep your weapon
 
+### [Features](/14ModlistVersions/R4-Release-Notes-Features/)
 ### [Bugfixes](/14ModlistVersions/R4-Release-Notes-Bugfixes/)
 ### [Mod Changes](/14ModlistVersions/R4-Release-Notes-Mod-Changes/)
 
