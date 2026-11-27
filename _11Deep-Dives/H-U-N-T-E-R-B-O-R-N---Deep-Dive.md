@@ -16,7 +16,7 @@ The mod's core philosophy is that hunting should take time, effort, and require 
 
 When you kill an animal in Wildlander with Hunterborn enabled, the carcass remains in the world. Walk up to it and interact with it to see your options: you can dress the carcass where it lies, or pick it up and carry it elsewhere (to camp, to a vendor, or wherever you prefer).
 
-**Why would you move a carcass?** Because field dressing a carcass is heavy work. If you're on an expedition deep in the wilderness, you might want to pick it up and haul it back to your camp where you have time, space, and access to tools like tanning racks. The weight consideration is real—a small rabbit carcass is manageable, but an elk carcass can be impossible to carry if you're already laden with gear. A bear or a cow may be too heavy to lift at all, and monster carcasses such as trolls and dragons can never be picked up. This weight mechanic naturally limits what you can realistically hunt and process in one outing, encouraging thoughtful hunting decisions.
+**Why would you move a carcass?** Because field dressing a carcass is heavy work. If you're on an expedition deep in the wilderness, you might want to pick it up and haul it back to your camp where you have a campfire to keep warm, time, space, and access to tools like tanning racks. The weight consideration is real—a small rabbit carcass is manageable, but an elk carcass can be impossible to carry if you're already laden with gear. A bear or a cow may be too heavy to lift at all, and monster carcasses such as trolls and dragons can never be picked up. This weight mechanic naturally limits what you can realistically hunt and process in one outing, encouraging thoughtful hunting decisions.
 
 ## The Harvesting Process
 
@@ -103,7 +103,7 @@ Hunterborn uses **one knife at a time, for every action** (dressing, skinning, h
 What this means in practice:
 
 - **Carrying several knives does not stack their effects.** With Elven and Glass in your bag, Glass is used for everything and Elven's +20 skinning is never applied. With Elven and Orcish, Orcish is used, so you skin at -10.
-- **To get a particular knife's bonuses, leave the higher-ranked knives out of your inventory** (a chest at camp works) when you do that job. Swap them back in for butchering or harvesting.
+- **To get a particular knife's bonuses, drop the higher-ranked knives out of your inventory** (a chest at camp works) when you do that job. Swap them back in for butchering or harvesting.
 - **The Bound Hunting Knife** is a Conjuration spell. Its quality grows with your Conjuration skill (0-24 is Novice, 25-49 Apprentice, 50-74 Adept, 75-99 Expert, 100 Master) and it only counts while the conjured knife is in your inventory. Bound Master outranks every other knife, including Dragonbone, and is the only knife with both doubling effects.
 - **Glass doubling** applies to pelts and harvested materials (including eyes and hearts), not to meat. The chance is a flat 50%.
 - **The Curse of Daedra / Curse of Ebony** effects are the Hircine summons listed above; the roll happens on skinning (and, for Daedric, harvesting).
