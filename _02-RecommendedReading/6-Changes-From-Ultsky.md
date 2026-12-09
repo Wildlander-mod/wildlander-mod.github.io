@@ -7,7 +7,7 @@ description: Changes from Ultksy
 ---
 
 {: .info }
-> **New to Wildlander?** You can skip this section. This page is only relevant if you've played the previous Ultsky modlist. If you're starting fresh, jump to [Keybindings](7-Keybindings) or [Important Information](8-Important-Information).
+> **New to Wildlander?** You can skip this section. This page is only relevant if you've played the previous Ultsky modlist. If you're starting fresh, jump to [Keybindings](/02-RecommendedReading/7-Keybindings/) or [Important Information](/02-RecommendedReading/8-Important-Information/).
 
 ## Things which are not currently in release build
 

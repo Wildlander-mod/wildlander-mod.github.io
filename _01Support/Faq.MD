@@ -303,11 +303,11 @@ Some builds will really struggle in the endgame, so those builds will take a lot
 # Customization & Modding
 
 {: .warning}
-> For customization and modding questions, please see our [Modding Guide](https://wiki.wildlandermod.com/09-How-Do-i/ModdingGuide/) for detailed instructions and important limitations.
+> For customization and modding questions, please see our [Modding Guide](https://wiki.wildlandermod.com/09-How-Do-i/HowDoI/ModdingGuide/) for detailed instructions and important limitations.
 
 ## Can I modify Wildlander?
 
-Yes - however, please see the [Modding Guide](https://wiki.wildlandermod.com/09-How-Do-i/ModdingGuide/) for full details on what is and isn't supported.
+Yes - however, please see the [Modding Guide](https://wiki.wildlandermod.com/09-How-Do-i/HowDoI/ModdingGuide/) for full details on what is and isn't supported.
 
 ## Does Wildlander add any new content / Quest areas?
 
@@ -410,7 +410,7 @@ Sure. Here's a [link](https://wiki.wildlandermod.com\01Support\KnownIssues\).
 
 The in-game hotkey F11 will bring up a Gamepad / keyboard layout of all key bindings. Pressing F11 again will hide it. 
 
-You can also see them on [This](https://wiki.wildlandermod.com/02-RecommendedReading/8-Keybindings/) page.
+You can also see them on [This](https://wiki.wildlandermod.com/02-RecommendedReading/7-Keybindings/) page.
 
 ----------
 
@@ -430,7 +430,7 @@ For any other types of keyboards, you will need to press the key in the same "po
 
 You can also re-bind the keys if you prefer. Howeverm the ingame image will not update accordingly.
 
-There is an appropriate guide [here](https://wiki.wildlandermod.com/02-RecommendedReading/8-Keybindings/#how-do-i-rebind-the-keys).
+There is an appropriate guide [here](https://wiki.wildlandermod.com/02-RecommendedReading/7-Keybindings/#how-do-i-rebind-the-keys).
 
 ----------
 
