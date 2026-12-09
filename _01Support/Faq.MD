@@ -188,7 +188,7 @@ No, by default you will need to install English Skyrim - Special Edition to inst
 
 Backup any changes you have made to the modpack since your original install, as these will be lost. If you want to keep any mods you've added to your personal install, rename those mods to start with &#96;[NoDelete]&#96; to force Wabbajack to skip those files. 
 
-Then follow the instructions [here](https://wiki.wildlandermod.com\09-How-Do-i\How-Do-i\How-to-update)
+Then follow the instructions [here](https://wiki.wildlandermod.com/09-How-Do-i/HowDoI/How-to-update/)
 
 The latest version will always be available <a href="https://www.wildlandermod.com/download" target="_blank" rel="noopener noreferrer">here <svg viewBox="0 0 24 24" aria-labelledby="svg-external-link-title" width="1em" height="1em"><use xlink:href="#svg-external-link"></use></svg></a> for clean installations
 
