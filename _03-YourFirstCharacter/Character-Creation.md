@@ -158,6 +158,7 @@ For all races the Base health regen is 0% of 0.2 per second. Using items which i
 
 * **Acrobat**: Lockpicking, Marksman, One-Handed, Pickpocket, Sneak, Speechcraft
 * **Agent**: Illusion, Lockpicking, Marksman, One-Handed, Sneak, Speechcraft
+* **Archer**: Block, Evasion, Marksman, One-Handed, Smithing, Sneak
 * **Assassin**: Alchemy, Evasion, Lockpicking, Marksman, One-Handed, Sneak
 * **Barbarian**: Block, Evasion, Marksman, One-Handed, Smithing, Two-Handed
 * **Bard**: Block, Enchanting, Illusion, Evasion, One-Handed, Speechcraft
@@ -165,9 +166,11 @@ For all races the Base health regen is 0% of 0.2 per second. Using items which i
 * **Crusader**: Alchemy, Block, Destruction, Heavy Armor, One-Handed, Restoration
 * **Healer**: Alchemy, Alteration, Destruction, Illusion, Restoration, Speechcraft
 * **Knight**: Block, Enchanting, Heavy Armor, One-Handed, Restoration, Speechcraft
+* **Mage**: Alteration, Conjuration, Destruction, Enchanting, Illusion, Restoration
 * **Monk**: Alteration, Illusion, Lockpicking, Marksman, One-Handed, Sneak
 * **Nightblade**: Alteration, Destruction, Evasion, Lockpicking, One-Handed, Restoration
 * **Pilgrim**: Block, Illusion, Evasion, One-Handed, Smithing, Speechcraft
+* **Rogue**: Alchemy, Block, Illusion, Evasion, One-Handed, Speechcraft
 * **Scout**: Alchemy, Evasion, Marksman, One-Handed, Smithing, Sneak
 * **Sorcerer**: Alteration, Conjuration, Destruction, Enchanting, Heavy Armor, Restoration
 * **Spellsword**: Alteration, Destruction, Heavy Armor, Illusion, One-Handed, Restoration
