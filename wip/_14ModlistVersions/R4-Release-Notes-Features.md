@@ -310,6 +310,18 @@ You no longer have to take everything the creation menus offer.
 * **Training has a ceiling.** Train and Study stops at skill level 80, so you can't max every combat skill from books.
 * **Ignoring your needs is fatal.** SunHelm deaths are on, so going without food, water or sleep for too long can kill you. Without them, you could research all five schools of magic in one sitting without eating, drinking or sleeping, and be stuck with a research penalty that grows too fast to clear.
 
+### Vampirism
+
+Vampires are less punished in R4. The changes come from the *S.L.A.V.E. (Slightly Less Annoying Vampire Experience)* tweaks, now part of Wildlander, and follow the vampire design of Requiem 6. The full mechanics are on the [Vampirism](https://wiki.wildlandermod.com/08-SkillAnalysis/Vampirism/) page.
+
+* **Longer day.** Sunlight hurts from 6am to 6pm instead of 5am to 7pm. That is two extra safe hours, and an extra evening hour to talk to NPCs and finish quests.
+* **Slower hunger.** You move up a hunger stage every 6 hours instead of 4.8, so stages 1 to 4 take a whole day. A night in a friend's house no longer ends with everyone hostile.
+* **Gentler start.** A new vampire starts at stage 3, not stage 4, so you have 6 hours to find your first meal.
+* **Searing Sun.** No more instant death outdoors. Sunlight now deals continuous damage to Health, Stamina and Magicka that grows with each stage (10, 15, 20 and 25 per second at full sun), is reduced by weather and halved at dawn and dusk.
+
+{: .note}
+> The night bonuses of Vampire Strength now follow the new hours, 6pm to 6am.
+
 ---
 
 ## Graphics
